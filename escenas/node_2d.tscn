@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://jujo2i6sfoa8"]
+
+[ext_resource type="Texture2D" uid="uid://o5iwi5ldc6lg" path="res://models/Logo.png" id="1_1ac00"]
+
+[sub_resource type="Animation" id="Animation_67bck"]
+resource_name = "intro"
+length = 2.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Logo:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 1,
+"values": []
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_hdjqb"]
+_data = {
+&"intro": SubResource("Animation_67bck")
+}
+
+[node name="Node2D" type="Node2D" unique_id=1299829785]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=2073780084]
+libraries/ = SubResource("AnimationLibrary_hdjqb")
+
+[node name="Logo" type="Sprite2D" parent="." unique_id=1842185764]
+position = Vector2(144, 175)
+texture = ExtResource("1_1ac00")

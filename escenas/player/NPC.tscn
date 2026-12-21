@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://jwu28sgdt11o"]
+
+[ext_resource type="Texture2D" uid="uid://8nmd7vevxcu8" path="res://models/NPC/anim/caminar/abajo.svg" id="1_ahben"]
+[ext_resource type="Texture2D" uid="uid://b286c6yjtbbtp" path="res://models/NPC/anim/caminar/ariba.svg" id="2_yb1sb"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_asjsv"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_ahben")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_yb1sb")
+}],
+"loop": 1,
+"name": &"Caminar",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ahben"]
+radius = 126.0
+height = 590.0
+
+[node name="Area2D" type="Area2D" unique_id=2021288027]
+metadata/_edit_group_ = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1738929638]
+sprite_frames = SubResource("SpriteFrames_asjsv")
+animation = &"Caminar"
+frame = 1
+frame_progress = 0.3017381
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=202947395]
+position = Vector2(11, -33)
+shape = SubResource("CapsuleShape2D_ahben")

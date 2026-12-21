@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://cbw7xyd40a4fi"]
+
+[ext_resource type="Texture2D" uid="uid://d4m15qtc7ed" path="res://models/Personages/prota/PROTA_camina.svg" id="1_qla6h"]
+[ext_resource type="Texture2D" uid="uid://cyjeior0gbjen" path="res://models/Personages/prota/PROTA_camina1.svg" id="2_qppu3"]
+[ext_resource type="Texture2D" uid="uid://bo72wxqjb0pwn" path="res://models/Personages/prota/PROTA_camina2.svg" id="3_qppu3"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_v8nnx"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_qla6h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_qppu3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_qppu3")
+}],
+"loop": 1,
+"name": &"Camina",
+"speed": 5.0
+}]
+
+[node name="Node2D" type="Node2D" unique_id=1784352177]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=857208456]
+position = Vector2(532, 344)
+scale = Vector2(0.215, 0.215)
+sprite_frames = SubResource("SpriteFrames_v8nnx")
+animation = &"Camina"
+frame_progress = 0.33301142

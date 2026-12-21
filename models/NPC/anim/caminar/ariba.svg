@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="210mm"
+   height="297mm"
+   viewBox="0 0 210 297"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   sodipodi:docname="ariba.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.21425014"
+     inkscape:cx="214.70231"
+     inkscape:cy="305.71742"
+     inkscape:window-width="1366"
+     inkscape:window-height="690"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Capa 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <ellipse
+       style="fill:#666666;stroke-width:0.299912"
+       id="path1-3"
+       cx="107.32649"
+       cy="151.98235"
+       rx="28.712057"
+       ry="68.229729" />
+    <ellipse
+       style="fill:#ffffff;stroke-width:0.264583"
+       id="path2"
+       cx="107.84662"
+       cy="84.867554"
+       rx="22.485554"
+       ry="22.703861" />
+    <circle
+       style="fill:#000000;stroke-width:0.236554"
+       id="path3"
+       cx="98.412674"
+       cy="82.082436"
+       r="3" />
+    <circle
+       style="fill:#000000;stroke-width:0.236554"
+       id="circle3"
+       cx="117.81581"
+       cy="82.082436"
+       r="3" />
+    <rect
+       style="fill:#000000;stroke-width:0.264583"
+       id="rect3"
+       width="10.45829"
+       height="1.7752079"
+       x="92.773911"
+       y="75.388451"
+       ry="0.88760394" />
+    <rect
+       style="fill:#000000;stroke-width:0.264583"
+       id="rect4"
+       width="10.45829"
+       height="1.7752079"
+       x="112.49416"
+       y="75.388451"
+       ry="0.88760394" />
+  </g>
+</svg>

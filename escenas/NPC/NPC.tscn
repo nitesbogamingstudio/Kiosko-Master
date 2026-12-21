@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://c5mwtolf5827m"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_asjsv"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gpitm"]
+
+[node name="Area2D" type="Area2D" unique_id=2021288027]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1738929638]
+sprite_frames = SubResource("SpriteFrames_asjsv")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=202947395]
+shape = SubResource("RectangleShape2D_gpitm")

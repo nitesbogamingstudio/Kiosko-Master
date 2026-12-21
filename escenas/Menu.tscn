@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://c3wat2k7jarrf"]
+
+[ext_resource type="Script" uid="uid://drae1grjticai" path="res://Codico/gs/menu.gd" id="1_hw27t"]
+[ext_resource type="Script" uid="uid://d4djvyjkwi1pb" path="res://Codico/c#/MenuButton.cs" id="2_37x5u"]
+
+[node name="Menu" type="Control" unique_id=664946187]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_hw27t")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=9106975]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 400
+theme_override_constants/margin_top = 150
+theme_override_constants/margin_right = 400
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="MarginContainer" unique_id=650616496]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer2" unique_id=1048071987]
+layout_mode = 2
+theme_override_font_sizes/font_size = 90
+text = "Kiosko Master"
+horizontal_alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=428739388]
+layout_mode = 2
+alignment = 1
+
+[node name="Play" type="Button" parent="MarginContainer/VBoxContainer" unique_id=971342141]
+layout_mode = 2
+text = "Jugar"
+
+[node name="MenuButton" type="MenuButton" parent="MarginContainer/VBoxContainer" unique_id=1410689031]
+layout_mode = 2
+text = "Opciones"
+item_count = 2
+popup/item_0/text = "Valer verga"
+popup/item_0/id = 0
+popup/item_1/text = "Salir"
+popup/item_1/id = 1
+script = ExtResource("2_37x5u")
+
+[node name="Exit" type="Button" parent="MarginContainer/VBoxContainer" unique_id=1479495114]
+layout_mode = 2
+text = "Salir"
+
+[connection signal="pressed" from="MarginContainer/VBoxContainer/Play" to="." method="_on_play_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/Exit" to="." method="_on_exit_pressed"]

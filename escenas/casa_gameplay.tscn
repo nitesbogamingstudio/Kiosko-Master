@@ -1,6 +1,12 @@
 [gd_scene format=3 uid="uid://drouyds3rho15"]
 
-[ext_resource type="Script" uid="uid://dpjw7pn63ikf2" path="res://escenas/movimiento_empanada.gd" id="1_kjdg8"]
+[ext_resource type="Script" uid="uid://dt7wsr4ff33fp" path="res://escenas/físicas_empanada.gd" id="1_kjdg8"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_m37oq"]
+size = Vector2(1184, 142.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hemhh"]
+size = Vector2(208, 695)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_sk3ii"]
 size = Vector2(1151, 125)
@@ -14,6 +20,19 @@ size = Vector2(112, 66)
 offset_right = 1151.0
 offset_bottom = 646.0
 
+[node name="StaticBody2D3" type="StaticBody2D" parent="." unique_id=305902374]
+position = Vector2(553, 98)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D3" unique_id=1314229902]
+position = Vector2(13, 618)
+shape = SubResource("RectangleShape2D_m37oq")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1657468908]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1065733568]
+position = Vector2(-110, 333)
+shape = SubResource("RectangleShape2D_hemhh")
+
 [node name="mesa" type="ColorRect" parent="." unique_id=386805746]
 offset_left = -2.0
 offset_top = 481.0
@@ -21,6 +40,13 @@ offset_right = 1155.0
 offset_bottom = 606.0
 offset_transform_enabled = true
 color = Color(0.5, 0.34062597, 0.21699226, 1)
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="." unique_id=1655096482]
+position = Vector2(1153, 334)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D2" unique_id=680640059]
+position = Vector2(96, -4)
+shape = SubResource("RectangleShape2D_hemhh")
 
 [node name="Mesa física" type="StaticBody2D" parent="." unique_id=1972008938]
 position = Vector2(-2, 481)
@@ -44,3 +70,7 @@ metadata/_edit_use_anchors_ = true
 [node name="CollisionShape2D" type="CollisionShape2D" parent="empanada" unique_id=1175902595]
 position = Vector2(-1, -1)
 shape = SubResource("RectangleShape2D_kjdg8")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1584760119]
+position = Vector2(573, -70.75)
+shape = SubResource("RectangleShape2D_m37oq")

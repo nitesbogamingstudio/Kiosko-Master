@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://drouyds3rho15"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sk3ii"]
+size = Vector2(1151, 125)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kjdg8"]
+size = Vector2(112, 66)
+
+[node name="Casa Gameplay" type="Node2D" unique_id=1572012666]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1640586612]
+offset_right = 1151.0
+offset_bottom = 646.0
+
+[node name="mesa" type="ColorRect" parent="." unique_id=386805746]
+offset_left = -2.0
+offset_top = 481.0
+offset_right = 1155.0
+offset_bottom = 606.0
+offset_transform_enabled = true
+color = Color(0.5, 0.34062597, 0.21699226, 1)
+
+[node name="Mesa física" type="StaticBody2D" parent="." unique_id=1972008938]
+position = Vector2(-2, 481)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Mesa física" unique_id=1093467532]
+position = Vector2(577.5, 62.5)
+shape = SubResource("RectangleShape2D_sk3ii")
+
+[node name="empanada" type="RigidBody2D" parent="." unique_id=736163717]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="empanada" unique_id=1175902595]
+position = Vector2(476, 285)
+shape = SubResource("RectangleShape2D_kjdg8")
+
+[node name="visual" type="ColorRect" parent="empanada" unique_id=1305864758]
+offset_left = 427.0
+offset_top = 259.0
+offset_right = 521.0
+offset_bottom = 316.0
+color = Color(1, 0.697533, 0.14958507, 1)

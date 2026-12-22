@@ -1,6 +1,5 @@
 using Godot;
 using System;
-bool control_derecha = 0; 
 
 public partial class MenuButton : Godot.MenuButton
 {

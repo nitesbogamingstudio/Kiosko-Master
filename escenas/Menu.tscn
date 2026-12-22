@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://c3wat2k7jarrf"]
 
-[ext_resource type="Script" uid="uid://drae1grjticai" path="res://Codico/gs/menu.gd" id="1_hw27t"]
+[ext_resource type="Script" uid="uid://cr3s1fkyrttiy" path="res://escenas/Menu.cs" id="1_37x5u"]
 [ext_resource type="Script" uid="uid://d4djvyjkwi1pb" path="res://Codico/c#/MenuButton.cs" id="2_37x5u"]
 
 [node name="Menu" type="Control" unique_id=664946187]
@@ -10,7 +10,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-script = ExtResource("1_hw27t")
+script = ExtResource("1_37x5u")
 
 [node name="MarginContainer" type="MarginContainer" parent="." unique_id=9106975]
 layout_mode = 1

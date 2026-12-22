@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://drouyds3rho15"]
 
+[ext_resource type="Script" uid="uid://dpjw7pn63ikf2" path="res://escenas/movimiento_empanada.gd" id="1_kjdg8"]
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_sk3ii"]
 size = Vector2(1151, 125)
 
@@ -28,14 +30,17 @@ position = Vector2(577.5, 62.5)
 shape = SubResource("RectangleShape2D_sk3ii")
 
 [node name="empanada" type="RigidBody2D" parent="." unique_id=736163717]
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="empanada" unique_id=1175902595]
-position = Vector2(476, 285)
-shape = SubResource("RectangleShape2D_kjdg8")
+position = Vector2(554, 99)
+script = ExtResource("1_kjdg8")
 
 [node name="visual" type="ColorRect" parent="empanada" unique_id=1305864758]
-offset_left = 427.0
-offset_top = 259.0
-offset_right = 521.0
-offset_bottom = 316.0
+offset_left = -47.0
+offset_top = -27.0
+offset_right = 47.0
+offset_bottom = 30.0
 color = Color(1, 0.697533, 0.14958507, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="empanada" unique_id=1175902595]
+position = Vector2(-1, -1)
+shape = SubResource("RectangleShape2D_kjdg8")

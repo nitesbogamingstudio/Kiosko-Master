@@ -20,7 +20,7 @@ public partial class Menu : Control
 
 	private void OnPlayPressed()
 	{
-		GetTree().ChangeSceneToFile("res://escenas/game.tscn");
+		GetTree().ChangeSceneToFile("res://escenas/casa_gamelpay.tscn");
 	}
 
 	private void OnOptionsPressed()
